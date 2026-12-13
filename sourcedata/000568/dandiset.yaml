@@ -1,0 +1,269 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about:
+- identifier: UBERON:0002421
+  name: hippocampus
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_0000598
+  name: pyramidal neuron
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Valero, Manuel; Zutshi, Ipshita; Yoon, Euisik; Buzsáki, György (2026) Probing
+  subthreshold dynamics of hippocampal neurons by pulsed optogenetics (Version draft)
+  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000568/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: NYU Langone Health
+    schemaKey: Affiliation
+  email: valegarman@gmail.com
+  identifier: 0000-0001-7860-577X
+  includeInCitation: true
+  name: Valero, Manuel
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  - dcite:Researcher
+  - dcite:Conceptualization
+  - dcite:DataCurator
+  - dcite:FundingAcquisition
+  - dcite:Investigation
+  - dcite:Methodology
+  - dcite:ProjectAdministration
+  - dcite:FormalAnalysis
+  - dcite:Software
+  - dcite:Validation
+  - dcite:Visualization
+  schemaKey: Person
+  url: https://valeroneuroscience.com/
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: NYU Langone Health
+    schemaKey: Affiliation
+  identifier: 0000-0001-8180-0816
+  includeInCitation: true
+  name: Zutshi, Ipshita
+  roleName:
+  - dcite:Methodology
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00jmfr291
+    name: University of Michigan–Ann Arbor
+    schemaKey: Affiliation
+  - identifier: https://ror.org/01wjejq96
+    name: Yonsei University
+    schemaKey: Affiliation
+  identifier: 0000-0002-2127-1200
+  includeInCitation: true
+  name: Yoon, Euisik
+  roleName:
+  - dcite:Author
+  - dcite:FundingAcquisition
+  - dcite:Supervision
+  - dcite:ProjectAdministration
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: NYU Langone Health
+    schemaKey: Affiliation
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  email: gyorgy.buzsaki@nyumc.org
+  identifier: 0000-0002-3100-4800
+  includeInCitation: true
+  name: Buzsáki, György
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:FundingAcquisition
+  - dcite:Methodology
+  - dcite:ProjectAdministration
+  - dcite:Supervision
+  - dcite:Researcher
+  schemaKey: Person
+- awardNumber: ' LT0000717/2018, NIH MH107396, NS 090583 NSF PIRE, 1545858, U19 NS107616,
+    U19 NS104590, LT0000717/2018'
+  contactPoint: []
+  identifier: https://ror.org/02ebx7v45
+  includeInCitation: false
+  name: International Human Frontier Science Program Organization
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.hfsp.org/
+- awardNumber: MH107396
+  contactPoint: []
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nih.gov/
+- awardNumber: NS107616
+  contactPoint: []
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.nimh.nih.gov/
+- awardNumber: EMBO ALTF 1161-2017
+  contactPoint: []
+  identifier: https://ror.org/04wfr2810
+  includeInCitation: false
+  name: European Molecular Biology Organization
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.embo.org/
+- awardNumber: NeuroNex MINT grant 1707316
+  contactPoint: []
+  identifier: https://ror.org/021nxhr62
+  includeInCitation: false
+  name: National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nsf.gov/
+- awardNumber: Leon Levy Fellowship
+  contactPoint: []
+  identifier: https://ror.org/033hnyq61
+  includeInCitation: false
+  name: Leon Levy Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://leonlevyfoundation.org/
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  email: h.mayorquin@gmail.com
+  identifier: 0000-0002-5937-7537
+  includeInCitation: false
+  name: Mayorquin, Heberto
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- awardNumber: U19NS107616
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nih.gov/
+- awardNumber: NS 090583
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nih.gov/
+- awardNumber: NSF PIRE 1545858
+  identifier: https://ror.org/021nxhr62
+  includeInCitation: false
+  name: National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.nsf.gov/
+dateCreated: '2023-06-28T15:39:24.241528+00:00'
+description: 'Understanding how excitatory (E) and inhibitory (I) inputs are integrated
+  by neurons requires monitoring their subthreshold behavior. We probed the subthreshold
+  dynamics using optogenetic depolarizing pulses in hippocampal neuronal assemblies
+  in freely moving mice. Excitability decreased during sharp- wave ripples coupled
+  with increased I. In contrast to this “negative gain,” optogenetic probing showed
+  increased within-field excitability in place cells by weakening I and unmasked stable
+  place fields in initially non–place cells. Neuronal assemblies active during sharp-wave
+  ripples in the home cage predicted spatial overlap and sequences of place fields
+  of both place cells and unmasked preexisting place fields of non–place cells during
+  track running. Thus, indirect probing of subthreshold dynamics in neuronal populations
+  permits the disclosing of preexisting assemblies and modes of neuronal operations.
+
+
+  This dataset holds 27 recording sessions from four mice: fCamk1 (8 sessions), fCamk2
+  (3), fCamk3 (11) and fCamk5 (5). The sessions were chosen by the lab for this dataset.
+  The paper''s unit counts (966 classified units, 822 putative pyramidal cells and
+  144 putative interneurons) come from the fCamk1 and fCamk3 sessions. The fCamk2
+  and fCamk5 sessions are further recordings from the same experiment, and their units
+  do not enter those counts.
+
+
+  Each session follows the blocks of the paper''s Fig. S7D: a home-cage baseline,
+  home-cage stimulation, the linear maze, post-track stimulation and a post-track
+  baseline. Every fCamk3 and fCamk5 session then continues with a second half after
+  an injection, with its own home-cage, stimulation and maze blocks: 100 ul of DMSO
+  in 7 sessions and 100 ul of CNO (5 mg/kg) in 9. The paper does not analyse these
+  blocks. In each file the epochs table names them (behavioral_paradigm CNOPre to
+  CNOPost, or DMSOPre to DMSOPost) and gives the injection in its notes.
+
+
+  The fCamk2 sessions have no cell types, no identity of the stimulated uLED for each
+  pulse (only the pulse times), and no linearized position or trials. Session fCamk5
+  210406_sess10 has no cell types or light-response labels, because the lab''s cell-type
+  file describes a different spike sorting from the one in the file.
+
+
+  One session of the earlier version is not included: fCamk2 201015_sess4. In its
+  first sub-session the amplifier, auxiliary and supply files hold twice as many samples
+  as the timing, digital and analog input files, so the electrophysiology and the
+  spike times after that point are offset by 3,955.456 s from the behavior and the
+  epochs. Which half of the recording is correct cannot be told from the files. Version
+  0.230705.1633 still holds the earlier conversion of this session, which has the
+  same offset.'
+ethicsApproval: []
+id: DANDI:000568/draft
+identifier: DANDI:000568
+keywords:
+- Optogenetics
+- Subthreshold dynamics
+- Hippocampal formation
+- Place cells
+- Sharp-wave ripples
+- CA1
+- CA3
+- In vivo electrophysiology
+- Intracellular-like optogenetics
+- Excitability dynamics
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000568/versions/draft/assets/
+name: Probing subthreshold dynamics of hippocampal neurons by pulsed optogenetics
+protocol: []
+relatedResource:
+- identifier: https://doi.org/10.1126/science.abm1891
+  name: ' Probing subthreshold dynamics of hippocampal neurons by pulsed optogenetics'
+  relation: dcite:IsDescribedBy
+  repository: Science
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://www.science.org/doi/10.1126/science.abm1891
+- name: Conversion code for Valero et al. (2022) data (Buzsaki Lab)
+  relation: dcite:IsCompiledBy
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/buzsaki-lab-to-nwb/tree/master/buzsaki_lab_to_nwb/valero
+- name: Widget demonstration notebook for DANDI:000568
+  relation: dcite:IsSupplementedBy
+  resourceType: dcite:ComputationalNotebook
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/buzsaki-lab-to-nwb/blob/master/buzsaki_lab_to_nwb/valero/widget_demostration.ipynb
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000568/draft
+version: draft
+wasGeneratedBy: []
